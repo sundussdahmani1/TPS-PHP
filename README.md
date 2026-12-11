@@ -1,22 +1,15 @@
-# Travaux Pratiques — PHP & MySQL
+# TP 02 — Système CAPTCHA
 
-Bienvenue sur mon dépôt de Travaux Pratiques en PHP et MySQL, réalisé par **Dahmani Sondosse**.
+Travaux Pratiques PHP & MySQL — **Dahmani Sondosse**
 
-Vous trouverez ici les différents TPs réalisés dans le cadre du module, organisés par branche afin de garder chaque projet propre et facile à consulter.
+Ce deuxième TP implémente un système de vérification CAPTCHA en PHP, avec génération d'image et contrôle strict via les sessions (`$_SESSION`).
 
-## Accès aux TPs par branche
+## Contenu du dossier `tp2/`
 
-Cliquez sur le lien correspondant pour ouvrir directement le TP souhaité :
-
-- **Branche `tp1`** — [TP 01 : CRUD PHP & MySQL](https://github.com/sundussdahmani1/TPS-PHP/tree/tp1)  
-  Gestion complète des données (Création, Lecture, Mise à jour, Suppression) avec PDO et requêtes préparées.
-
-- **Branche `tp2`** — [TP 02 : Système CAPTCHA](https://github.com/sundussdahmani1/TPS-PHP/tree/tp2)  
-  Génération et vérification stricte de CAPTCHA à l'aide des sessions PHP (`$_SESSION`).
-
-- **Branche `tp3`** — [TP 03 : Mini Chat PHP](https://github.com/sundussdahmani1/TPS-PHP/tree/tp3)  
-  Application de messagerie instantanée développée en PHP.
+- `captcha.php` : Génération dynamique de l'image CAPTCHA et stockage du code en session.
+- `index.php` : Formulaire de test et vérification de la saisie utilisateur.
+- `style.css` : Feuille de style de l'interface.
 
 ---
 
-*Réalisé par Dahmani Sondosse.*
+[← Retour à la branche principale (`main`)](https://github.com/sundussdahmani1/TPS-PHP/tree/main)
