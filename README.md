@@ -1,6 +1,6 @@
-# Travaux Pratiques — PHP & MySQL
+# Travaux Pratiques PHP & MySQL
 
-Bienvenue sur mon dépôt de Travaux Pratiques en PHP et MySQL, réalisé par **Dahmani Sondosse**.
+Travaux Pratiques en PHP et MySQL, réalisé par **Dahmani Sondosse**.
 
 Vous trouverez ici les différents TPs réalisés dans le cadre du module, organisés par branche afin de garder chaque projet propre et facile à consulter.
 
