@@ -1,13 +1,13 @@
-# TP 02 — Système CAPTCHA
+# TP 02 — Système CAPTCHA en PHP
 
 Travaux Pratiques PHP & MySQL — **Dahmani Sondosse**
 
-Ce deuxième TP implémente un système de vérification CAPTCHA en PHP, avec génération d'image et contrôle strict via les sessions (`$_SESSION`).
+Ce deuxième TP implémente un système de CAPTCHA avec génération dynamique et vérification stricte côté serveur à l'aide des sessions PHP (`$_SESSION`).
 
 ## Contenu du dossier `tp2/`
 
-- `captcha.php` : Génération dynamique de l'image CAPTCHA et stockage du code en session.
-- `index.php` : Formulaire de test et vérification de la saisie utilisateur.
+- `captcha.php` : Génération du code CAPTCHA et stockage en session.
+- `index.php` : Formulaire de validation et vérification du code saisi.
 - `style.css` : Feuille de style de l'interface.
 
 ---
