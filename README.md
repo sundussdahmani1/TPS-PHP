@@ -1,22 +1,15 @@
-# Travaux Pratiques — PHP & MySQL
+# TP 03 — Mini Chat PHP
 
-Bienvenue sur mon dépôt de Travaux Pratiques en PHP et MySQL, réalisé par **Dahmani Sondosse**.
+Travaux Pratiques PHP & MySQL — **Dahmani Sondosse**
 
-Vous trouverez ici les différents TPs réalisés dans le cadre du module, organisés par branche afin de garder chaque projet propre et facile à consulter.
+Ce troisième TP consiste en une application de messagerie instantanée (Mini Chat) développée en PHP.
 
-## Accès aux TPs par branche
+## Contenu du dossier `tp3/`
 
-Cliquez sur le lien correspondant pour ouvrir directement le TP souhaité :
-
-- **Branche `tp1`** — [TP 01 : CRUD PHP & MySQL](https://github.com/sundussdahmani1/TPS-PHP/tree/tp1)  
-  Gestion complète des données (Création, Lecture, Mise à jour, Suppression) avec PDO et requêtes préparées.
-
-- **Branche `tp2`** — [TP 02 : Système CAPTCHA](https://github.com/sundussdahmani1/TPS-PHP/tree/tp2)  
-  Génération et vérification stricte de CAPTCHA à l'aide des sessions PHP (`$_SESSION`).
-
-- **Branche `tp3`** — [TP 03 : Mini Chat PHP](https://github.com/sundussdahmani1/TPS-PHP/tree/tp3)  
-  Application de messagerie instantanée développée en PHP.
+- `index.php` : Interface principale du mini chat.
+- `messages.php` : Gestion de l'envoi et de l'affichage des messages.
+- `style.css` : Feuille de style de l'interface.
 
 ---
 
-*Réalisé par Dahmani Sondosse.*
+[← Retour à la branche principale (`main`)](https://github.com/sundussdahmani1/TPS-PHP/tree/main)
